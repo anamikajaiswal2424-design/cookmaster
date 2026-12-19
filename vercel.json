@@ -1,0 +1,13 @@
+{
+  "builds": [
+    { "src": "api/index.php", "use": "vercel-php@0.9.0" },
+    { "src": "site.html", "use": "@vercel/static" },
+    { "src": "site.css", "use": "@vercel/static" },
+    { "src": "site.js", "use": "@vercel/static" },
+    { "src": "images/**", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/api/index.php" }
+  ]
+}
